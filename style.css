@@ -1,0 +1,31 @@
+body{
+font-family:Arial;
+text-align:center;
+background:linear-gradient(to right,#43cea2,#185a9d);
+color:white;
+}
+
+.box{
+background:white;
+color:black;
+padding:25px;
+width:320px;
+margin:auto;
+border-radius:15px;
+box-shadow:0 0 20px black;
+}
+
+input{
+margin:6px;
+padding:8px;
+width:90%;
+}
+
+button{
+padding:10px;
+background:#185a9d;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
